@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+checkpoints/_tmp.json
+*.mp4
+.venv/
