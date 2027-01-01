@@ -1,0 +1,36 @@
+[
+ {
+  "iter": 0,
+  "env_steps": 0,
+  "file": "policies/iter_0000.json"
+ },
+ {
+  "iter": 2,
+  "env_steps": 16384,
+  "file": "policies/iter_0002.json"
+ },
+ {
+  "iter": 8,
+  "env_steps": 65536,
+  "file": "policies/iter_0008.json"
+ },
+ {
+  "iter": 25,
+  "env_steps": 204800,
+  "file": "policies/iter_0025.json"
+ },
+ {
+  "iter": 60,
+  "env_steps": 491520,
+  "file": "policies/iter_0060.json"
+ },
+ {
+  "iter": 150,
+  "env_steps": 1228800,
+  "file": "policies/iter_0150.json"
+ },
+ {
+  "iter": "best",
+  "file": "policies/best.json"
+ }
+]

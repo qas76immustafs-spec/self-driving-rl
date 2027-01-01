@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Self-driving RL · a car that taught itself to drive</title>
+<meta name="description" content="A PPO agent that learned to drive from scratch, running live in your browser. Race it, or watch it learn.">
+<style>
+  :root { --bg:#0e1117; --panel:#161b24; --line:#262d3a; --text:#ebedf2; --muted:#8c94a3;
+          --agent:#ffb81c; --base:#569cff; --you:#ff6b8b; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text);
+         font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Inter, sans-serif; }
+  header { max-width:1100px; margin:0 auto; padding:28px 20px 8px; }
+  h1 { margin:0 0 6px; font-size:28px; letter-spacing:-0.02em; }
+  header p { margin:0; color:var(--muted); max-width:760px; }
+  main { max-width:1100px; margin:0 auto; padding:16px 20px 40px;
+         display:grid; grid-template-columns: 1fr 300px; gap:18px; }
+  @media (max-width: 860px) { main { grid-template-columns: 1fr; } }
+  .stage { align-self:start; background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:10px; }
+  canvas { width:100%; height:auto; display:block; border-radius:10px; background:var(--bg); }
+  .panel { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:16px; }
+  .panel h2 { font-size:13px; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); margin:0 0 10px; }
+  .row { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:14px; }
+  button, select, input { font:inherit; color:var(--text); background:#1f2633; border:1px solid var(--line);
+                          border-radius:9px; padding:7px 11px; }
+  button { cursor:pointer; } button:hover { border-color:#3b4558; }
+  button.primary { background:var(--agent); color:#111; border-color:var(--agent); font-weight:600; }
+  select, input { width:100%; }
+  label { display:block; font-size:13px; color:var(--muted); margin:0 0 4px; }
+  .check { display:flex; align-items:center; gap:8px; margin:6px 0; color:var(--text); font-size:14px; }
+  .check input { width:auto; }
+  .stats { font-variant-numeric: tabular-nums; font-size:14px; }
+  .stats div { display:flex; justify-content:space-between; padding:5px 0; border-bottom:1px solid var(--line); }
+  .dot { display:inline-block; width:10px; height:10px; border-radius:3px; margin-right:6px; }
+  .note { color:var(--muted); font-size:13px; margin-top:12px; }
+  a { color:var(--agent); }
+  footer { max-width:1100px; margin:0 auto; padding:0 20px 30px; color:var(--muted); font-size:13px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>A car that taught itself to drive</h1>
+  <p>This neural network learned to drive with reinforcement learning (PPO). It only sees nine distance
+     sensors and its speed, and it has never seen these tracks before. Everything runs in your browser.</p>
+</header>
+<main>
+  <div class="stage"><canvas id="c" width="1000" height="720"></canvas></div>
+  <aside>
+    <div class="panel">
+      <h2>Track</h2>
+      <div class="row">
+        <button class="primary" id="newTrack">New track</button>
+        <button id="restart">Restart</button>
+      </div>
+      <label for="brain">Brain</label>
+      <select id="brain"></select>
+      <div style="height:12px"></div>
+      <label for="speed">Simulation speed</label>
+      <select id="speed"><option value="1">1×</option><option value="2" selected>2×</option><option value="4">4×</option></select>
+      <div style="height:10px"></div>
+      <label class="check"><input type="checkbox" id="showRays" checked> Show sensors</label>
+      <label class="check"><input type="checkbox" id="raceBase"> Race the hand-tuned controller</label>
+      <label class="check"><input type="checkbox" id="raceYou"> Race it yourself (arrow keys / WASD)</label>
+    </div>
+    <div class="panel" style="margin-top:14px">
+      <h2>Live</h2>
+      <div class="stats" id="stats"></div>
+      <p class="note">Two laps to finish. Touching a wall ends the run.</p>
+    </div>
+    <p class="note">Code, training and tests: <a href="https://github.com/qas76immustafs-spec/self-driving-rl">github.com/qas76immustafs-spec/self-driving-rl</a></p>
+  </aside>
+</main>
+<footer>Built by Qasim Mustafa · PPO written from scratch in PyTorch · simulator mirrored in JavaScript and tested for identical behaviour.</footer>
+<script src="sim.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
