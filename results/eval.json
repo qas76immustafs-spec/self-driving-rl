@@ -1,0 +1,1431 @@
+{
+ "baseline_params": {
+  "gain": 12,
+  "fast": 0.5,
+  "slow": 0.35,
+  "coast": 0.0,
+  "brake": -1.0
+ },
+ "baseline": {
+  "tracks": 100,
+  "finish_rate": 1.0,
+  "crash_rate": 0.0,
+  "one_lap_rate": 1.0,
+  "mean_laps": 2.005127725437321,
+  "mean_steps_finished": 237.07,
+  "results": [
+   {
+    "seed": 1000000,
+    "laps": 2.0022545800223237,
+    "crashed": false,
+    "finished": true,
+    "steps": 211
+   },
+   {
+    "seed": 1000001,
+    "laps": 2.0051284314316975,
+    "crashed": false,
+    "finished": true,
+    "steps": 217
+   },
+   {
+    "seed": 1000002,
+    "laps": 2.0023836691928594,
+    "crashed": false,
+    "finished": true,
+    "steps": 237
+   },
+   {
+    "seed": 1000003,
+    "laps": 2.0099503799875134,
+    "crashed": false,
+    "finished": true,
+    "steps": 236
+   },
+   {
+    "seed": 1000004,
+    "laps": 2.0041156155506803,
+    "crashed": false,
+    "finished": true,
+    "steps": 237
+   },
+   {
+    "seed": 1000005,
+    "laps": 2.004984256651148,
+    "crashed": false,
+    "finished": true,
+    "steps": 238
+   },
+   {
+    "seed": 1000006,
+    "laps": 2.003777116988585,
+    "crashed": false,
+    "finished": true,
+    "steps": 260
+   },
+   {
+    "seed": 1000007,
+    "laps": 2.003364424914254,
+    "crashed": false,
+    "finished": true,
+    "steps": 227
+   },
+   {
+    "seed": 1000008,
+    "laps": 2.0034024201967426,
+    "crashed": false,
+    "finished": true,
+    "steps": 234
+   },
+   {
+    "seed": 1000009,
+    "laps": 2.0067653057858763,
+    "crashed": false,
+    "finished": true,
+    "steps": 222
+   },
+   {
+    "seed": 1000010,
+    "laps": 2.0066383924520856,
+    "crashed": false,
+    "finished": true,
+    "steps": 252
+   },
+   {
+    "seed": 1000011,
+    "laps": 2.0020597146875536,
+    "crashed": false,
+    "finished": true,
+    "steps": 257
+   },
+   {
+    "seed": 1000012,
+    "laps": 2.0078547775372138,
+    "crashed": false,
+    "finished": true,
+    "steps": 189
+   },
+   {
+    "seed": 1000013,
+    "laps": 2.000981071325188,
+    "crashed": false,
+    "finished": true,
+    "steps": 231
+   },
+   {
+    "seed": 1000014,
+    "laps": 2.0053691224869663,
+    "crashed": false,
+    "finished": true,
+    "steps": 250
+   },
+   {
+    "seed": 1000015,
+    "laps": 2.004634677602021,
+    "crashed": false,
+    "finished": true,
+    "steps": 224
+   },
+   {
+    "seed": 1000016,
+    "laps": 2.0009551661516065,
+    "crashed": false,
+    "finished": true,
+    "steps": 242
+   },
+   {
+    "seed": 1000017,
+    "laps": 2.0054463731998453,
+    "crashed": false,
+    "finished": true,
+    "steps": 241
+   },
+   {
+    "seed": 1000018,
+    "laps": 2.0027085099606894,
+    "crashed": false,
+    "finished": true,
+    "steps": 235
+   },
+   {
+    "seed": 1000019,
+    "laps": 2.0053968825855972,
+    "crashed": false,
+    "finished": true,
+    "steps": 249
+   },
+   {
+    "seed": 1000020,
+    "laps": 2.0053063704476486,
+    "crashed": false,
+    "finished": true,
+    "steps": 241
+   },
+   {
+    "seed": 1000021,
+    "laps": 2.004033906927679,
+    "crashed": false,
+    "finished": true,
+    "steps": 224
+   },
+   {
+    "seed": 1000022,
+    "laps": 2.0094134387265243,
+    "crashed": false,
+    "finished": true,
+    "steps": 248
+   },
+   {
+    "seed": 1000023,
+    "laps": 2.005767148143853,
+    "crashed": false,
+    "finished": true,
+    "steps": 243
+   },
+   {
+    "seed": 1000024,
+    "laps": 2.0073022366465136,
+    "crashed": false,
+    "finished": true,
+    "steps": 212
+   },
+   {
+    "seed": 1000025,
+    "laps": 2.003998687868888,
+    "crashed": false,
+    "finished": true,
+    "steps": 219
+   },
+   {
+    "seed": 1000026,
+    "laps": 2.0038370090945334,
+    "crashed": false,
+    "finished": true,
+    "steps": 230
+   },
+   {
+    "seed": 1000027,
+    "laps": 2.008457093418183,
+    "crashed": false,
+    "finished": true,
+    "steps": 268
+   },
+   {
+    "seed": 1000028,
+    "laps": 2.0085893025705044,
+    "crashed": false,
+    "finished": true,
+    "steps": 238
+   },
+   {
+    "seed": 1000029,
+    "laps": 2.0044370766264636,
+    "crashed": false,
+    "finished": true,
+    "steps": 235
+   },
+   {
+    "seed": 1000030,
+    "laps": 2.008985380444878,
+    "crashed": false,
+    "finished": true,
+    "steps": 220
+   },
+   {
+    "seed": 1000031,
+    "laps": 2.0005306523099806,
+    "crashed": false,
+    "finished": true,
+    "steps": 227
+   },
+   {
+    "seed": 1000032,
+    "laps": 2.0061319995867817,
+    "crashed": false,
+    "finished": true,
+    "steps": 218
+   },
+   {
+    "seed": 1000033,
+    "laps": 2.0002794485268813,
+    "crashed": false,
+    "finished": true,
+    "steps": 239
+   },
+   {
+    "seed": 1000034,
+    "laps": 2.0044138397054905,
+    "crashed": false,
+    "finished": true,
+    "steps": 235
+   },
+   {
+    "seed": 1000035,
+    "laps": 2.0070163471062155,
+    "crashed": false,
+    "finished": true,
+    "steps": 259
+   },
+   {
+    "seed": 1000036,
+    "laps": 2.0028229513091342,
+    "crashed": false,
+    "finished": true,
+    "steps": 204
+   },
+   {
+    "seed": 1000037,
+    "laps": 2.003007558629272,
+    "crashed": false,
+    "finished": true,
+    "steps": 274
+   },
+   {
+    "seed": 1000038,
+    "laps": 2.0017441280121546,
+    "crashed": false,
+    "finished": true,
+    "steps": 226
+   },
+   {
+    "seed": 1000039,
+    "laps": 2.0076933574798876,
+    "crashed": false,
+    "finished": true,
+    "steps": 239
+   },
+   {
+    "seed": 1000040,
+    "laps": 2.005808059006343,
+    "crashed": false,
+    "finished": true,
+    "steps": 284
+   },
+   {
+    "seed": 1000041,
+    "laps": 2.001698906831094,
+    "crashed": false,
+    "finished": true,
+    "steps": 231
+   },
+   {
+    "seed": 1000042,
+    "laps": 2.004023953506009,
+    "crashed": false,
+    "finished": true,
+    "steps": 259
+   },
+   {
+    "seed": 1000043,
+    "laps": 2.0056012901125815,
+    "crashed": false,
+    "finished": true,
+    "steps": 217
+   },
+   {
+    "seed": 1000044,
+    "laps": 2.002275752233411,
+    "crashed": false,
+    "finished": true,
+    "steps": 265
+   },
+   {
+    "seed": 1000045,
+    "laps": 2.0088276552824937,
+    "crashed": false,
+    "finished": true,
+    "steps": 214
+   },
+   {
+    "seed": 1000046,
+    "laps": 2.004168707175169,
+    "crashed": false,
+    "finished": true,
+    "steps": 236
+   },
+   {
+    "seed": 1000047,
+    "laps": 2.006650955815886,
+    "crashed": false,
+    "finished": true,
+    "steps": 232
+   },
+   {
+    "seed": 1000048,
+    "laps": 2.00548543070251,
+    "crashed": false,
+    "finished": true,
+    "steps": 222
+   },
+   {
+    "seed": 1000049,
+    "laps": 2.006297924346364,
+    "crashed": false,
+    "finished": true,
+    "steps": 267
+   },
+   {
+    "seed": 1000050,
+    "laps": 2.000882093351624,
+    "crashed": false,
+    "finished": true,
+    "steps": 232
+   },
+   {
+    "seed": 1000051,
+    "laps": 2.002701599180785,
+    "crashed": false,
+    "finished": true,
+    "steps": 223
+   },
+   {
+    "seed": 1000052,
+    "laps": 2.0101378090004385,
+    "crashed": false,
+    "finished": true,
+    "steps": 235
+   },
+   {
+    "seed": 1000053,
+    "laps": 2.0061849684767448,
+    "crashed": false,
+    "finished": true,
+    "steps": 242
+   },
+   {
+    "seed": 1000054,
+    "laps": 2.002501185891174,
+    "crashed": false,
+    "finished": true,
+    "steps": 238
+   },
+   {
+    "seed": 1000055,
+    "laps": 2.0016144709183843,
+    "crashed": false,
+    "finished": true,
+    "steps": 292
+   },
+   {
+    "seed": 1000056,
+    "laps": 2.0082987193413855,
+    "crashed": false,
+    "finished": true,
+    "steps": 240
+   },
+   {
+    "seed": 1000057,
+    "laps": 2.0025333794459708,
+    "crashed": false,
+    "finished": true,
+    "steps": 256
+   },
+   {
+    "seed": 1000058,
+    "laps": 2.0001116977622933,
+    "crashed": false,
+    "finished": true,
+    "steps": 239
+   },
+   {
+    "seed": 1000059,
+    "laps": 2.004051217654569,
+    "crashed": false,
+    "finished": true,
+    "steps": 240
+   },
+   {
+    "seed": 1000060,
+    "laps": 2.006313193541847,
+    "crashed": false,
+    "finished": true,
+    "steps": 253
+   },
+   {
+    "seed": 1000061,
+    "laps": 2.003943726567736,
+    "crashed": false,
+    "finished": true,
+    "steps": 256
+   },
+   {
+    "seed": 1000062,
+    "laps": 2.002538966700737,
+    "crashed": false,
+    "finished": true,
+    "steps": 268
+   },
+   {
+    "seed": 1000063,
+    "laps": 2.0003607385327333,
+    "crashed": false,
+    "finished": true,
+    "steps": 247
+   },
+   {
+    "seed": 1000064,
+    "laps": 2.0026830457849214,
+    "crashed": false,
+    "finished": true,
+    "steps": 239
+   },
+   {
+    "seed": 1000065,
+    "laps": 2.010099817256505,
+    "crashed": false,
+    "finished": true,
+    "steps": 249
+   },
+   {
+    "seed": 1000066,
+    "laps": 2.0100187947559176,
+    "crashed": false,
+    "finished": true,
+    "steps": 252
+   },
+   {
+    "seed": 1000067,
+    "laps": 2.007671667347234,
+    "crashed": false,
+    "finished": true,
+    "steps": 269
+   },
+   {
+    "seed": 1000068,
+    "laps": 2.004096219938248,
+    "crashed": false,
+    "finished": true,
+    "steps": 231
+   },
+   {
+    "seed": 1000069,
+    "laps": 2.007445180732017,
+    "crashed": false,
+    "finished": true,
+    "steps": 236
+   },
+   {
+    "seed": 1000070,
+    "laps": 2.0107453915394,
+    "crashed": false,
+    "finished": true,
+    "steps": 220
+   },
+   {
+    "seed": 1000071,
+    "laps": 2.008180566871469,
+    "crashed": false,
+    "finished": true,
+    "steps": 224
+   },
+   {
+    "seed": 1000072,
+    "laps": 2.003539252913658,
+    "crashed": false,
+    "finished": true,
+    "steps": 222
+   },
+   {
+    "seed": 1000073,
+    "laps": 2.0088625974848293,
+    "crashed": false,
+    "finished": true,
+    "steps": 212
+   },
+   {
+    "seed": 1000074,
+    "laps": 2.0113860631297436,
+    "crashed": false,
+    "finished": true,
+    "steps": 216
+   },
+   {
+    "seed": 1000075,
+    "laps": 2.00608446378376,
+    "crashed": false,
+    "finished": true,
+    "steps": 239
+   },
+   {
+    "seed": 1000076,
+    "laps": 2.009107287092401,
+    "crashed": false,
+    "finished": true,
+    "steps": 245
+   },
+   {
+    "seed": 1000077,
+    "laps": 2.0047966683264096,
+    "crashed": false,
+    "finished": true,
+    "steps": 225
+   },
+   {
+    "seed": 1000078,
+    "laps": 2.002245914632257,
+    "crashed": false,
+    "finished": true,
+    "steps": 241
+   },
+   {
+    "seed": 1000079,
+    "laps": 2.006051723878727,
+    "crashed": false,
+    "finished": true,
+    "steps": 243
+   },
+   {
+    "seed": 1000080,
+    "laps": 2.0039460058954908,
+    "crashed": false,
+    "finished": true,
+    "steps": 262
+   },
+   {
+    "seed": 1000081,
+    "laps": 2.0068588483241334,
+    "crashed": false,
+    "finished": true,
+    "steps": 208
+   },
+   {
+    "seed": 1000082,
+    "laps": 2.0001085422220237,
+    "crashed": false,
+    "finished": true,
+    "steps": 221
+   },
+   {
+    "seed": 1000083,
+    "laps": 2.009941160648832,
+    "crashed": false,
+    "finished": true,
+    "steps": 230
+   },
+   {
+    "seed": 1000084,
+    "laps": 2.00321210749412,
+    "crashed": false,
+    "finished": true,
+    "steps": 245
+   },
+   {
+    "seed": 1000085,
+    "laps": 2.0034221114325197,
+    "crashed": false,
+    "finished": true,
+    "steps": 236
+   },
+   {
+    "seed": 1000086,
+    "laps": 2.0025197314031513,
+    "crashed": false,
+    "finished": true,
+    "steps": 241
+   },
+   {
+    "seed": 1000087,
+    "laps": 2.002229218702538,
+    "crashed": false,
+    "finished": true,
+    "steps": 228
+   },
+   {
+    "seed": 1000088,
+    "laps": 2.0066315514995727,
+    "crashed": false,
+    "finished": true,
+    "steps": 222
+   },
+   {
+    "seed": 1000089,
+    "laps": 2.000755058021508,
+    "crashed": false,
+    "finished": true,
+    "steps": 210
+   },
+   {
+    "seed": 1000090,
+    "laps": 2.006615089152833,
+    "crashed": false,
+    "finished": true,
+    "steps": 228
+   },
+   {
+    "seed": 1000091,
+    "laps": 2.0060025081506607,
+    "crashed": false,
+    "finished": true,
+    "steps": 256
+   },
+   {
+    "seed": 1000092,
+    "laps": 2.006825122898185,
+    "crashed": false,
+    "finished": true,
+    "steps": 237
+   },
+   {
+    "seed": 1000093,
+    "laps": 2.0066297316328208,
+    "crashed": false,
+    "finished": true,
+    "steps": 230
+   },
+   {
+    "seed": 1000094,
+    "laps": 2.0089983100115076,
+    "crashed": false,
+    "finished": true,
+    "steps": 258
+   },
+   {
+    "seed": 1000095,
+    "laps": 2.0068469479873015,
+    "crashed": false,
+    "finished": true,
+    "steps": 229
+   },
+   {
+    "seed": 1000096,
+    "laps": 2.00437680114337,
+    "crashed": false,
+    "finished": true,
+    "steps": 247
+   },
+   {
+    "seed": 1000097,
+    "laps": 2.005429884481802,
+    "crashed": false,
+    "finished": true,
+    "steps": 214
+   },
+   {
+    "seed": 1000098,
+    "laps": 2.0054950883696017,
+    "crashed": false,
+    "finished": true,
+    "steps": 241
+   },
+   {
+    "seed": 1000099,
+    "laps": 2.007962845122466,
+    "crashed": false,
+    "finished": true,
+    "steps": 225
+   }
+  ]
+ },
+ "agent": {
+  "tracks": 100,
+  "finish_rate": 1.0,
+  "crash_rate": 0.0,
+  "one_lap_rate": 1.0,
+  "mean_laps": 2.005270500734659,
+  "mean_steps_finished": 213.09,
+  "results": [
+   {
+    "seed": 1000000,
+    "laps": 2.0013169110305964,
+    "crashed": false,
+    "finished": true,
+    "steps": 199
+   },
+   {
+    "seed": 1000001,
+    "laps": 2.007022238700422,
+    "crashed": false,
+    "finished": true,
+    "steps": 197
+   },
+   {
+    "seed": 1000002,
+    "laps": 2.007235223174911,
+    "crashed": false,
+    "finished": true,
+    "steps": 214
+   },
+   {
+    "seed": 1000003,
+    "laps": 2.0078854964092843,
+    "crashed": false,
+    "finished": true,
+    "steps": 218
+   },
+   {
+    "seed": 1000004,
+    "laps": 2.0075163810945686,
+    "crashed": false,
+    "finished": true,
+    "steps": 217
+   },
+   {
+    "seed": 1000005,
+    "laps": 2.0107043272399725,
+    "crashed": false,
+    "finished": true,
+    "steps": 209
+   },
+   {
+    "seed": 1000006,
+    "laps": 2.009617626772231,
+    "crashed": false,
+    "finished": true,
+    "steps": 227
+   },
+   {
+    "seed": 1000007,
+    "laps": 2.009528279752848,
+    "crashed": false,
+    "finished": true,
+    "steps": 206
+   },
+   {
+    "seed": 1000008,
+    "laps": 2.0076192046183086,
+    "crashed": false,
+    "finished": true,
+    "steps": 218
+   },
+   {
+    "seed": 1000009,
+    "laps": 2.0050498219804234,
+    "crashed": false,
+    "finished": true,
+    "steps": 210
+   },
+   {
+    "seed": 1000010,
+    "laps": 2.006480208194458,
+    "crashed": false,
+    "finished": true,
+    "steps": 229
+   },
+   {
+    "seed": 1000011,
+    "laps": 2.0066823311748774,
+    "crashed": false,
+    "finished": true,
+    "steps": 220
+   },
+   {
+    "seed": 1000012,
+    "laps": 2.010560936126789,
+    "crashed": false,
+    "finished": true,
+    "steps": 182
+   },
+   {
+    "seed": 1000013,
+    "laps": 2.003358225092533,
+    "crashed": false,
+    "finished": true,
+    "steps": 207
+   },
+   {
+    "seed": 1000014,
+    "laps": 2.001030865322785,
+    "crashed": false,
+    "finished": true,
+    "steps": 210
+   },
+   {
+    "seed": 1000015,
+    "laps": 2.0083682795267053,
+    "crashed": false,
+    "finished": true,
+    "steps": 197
+   },
+   {
+    "seed": 1000016,
+    "laps": 2.0048614095742843,
+    "crashed": false,
+    "finished": true,
+    "steps": 221
+   },
+   {
+    "seed": 1000017,
+    "laps": 2.0083692677214375,
+    "crashed": false,
+    "finished": true,
+    "steps": 217
+   },
+   {
+    "seed": 1000018,
+    "laps": 2.001391462668432,
+    "crashed": false,
+    "finished": true,
+    "steps": 211
+   },
+   {
+    "seed": 1000019,
+    "laps": 2.008797185049609,
+    "crashed": false,
+    "finished": true,
+    "steps": 223
+   },
+   {
+    "seed": 1000020,
+    "laps": 2.000693653457131,
+    "crashed": false,
+    "finished": true,
+    "steps": 215
+   },
+   {
+    "seed": 1000021,
+    "laps": 2.0087517450036656,
+    "crashed": false,
+    "finished": true,
+    "steps": 203
+   },
+   {
+    "seed": 1000022,
+    "laps": 2.004465983210554,
+    "crashed": false,
+    "finished": true,
+    "steps": 219
+   },
+   {
+    "seed": 1000023,
+    "laps": 2.0033094069477215,
+    "crashed": false,
+    "finished": true,
+    "steps": 208
+   },
+   {
+    "seed": 1000024,
+    "laps": 2.0031208098452526,
+    "crashed": false,
+    "finished": true,
+    "steps": 198
+   },
+   {
+    "seed": 1000025,
+    "laps": 2.008280538387978,
+    "crashed": false,
+    "finished": true,
+    "steps": 203
+   },
+   {
+    "seed": 1000026,
+    "laps": 2.006399994059763,
+    "crashed": false,
+    "finished": true,
+    "steps": 221
+   },
+   {
+    "seed": 1000027,
+    "laps": 2.0026925541525693,
+    "crashed": false,
+    "finished": true,
+    "steps": 235
+   },
+   {
+    "seed": 1000028,
+    "laps": 2.001005412583804,
+    "crashed": false,
+    "finished": true,
+    "steps": 212
+   },
+   {
+    "seed": 1000029,
+    "laps": 2.005275968896296,
+    "crashed": false,
+    "finished": true,
+    "steps": 213
+   },
+   {
+    "seed": 1000030,
+    "laps": 2.0088712941741265,
+    "crashed": false,
+    "finished": true,
+    "steps": 203
+   },
+   {
+    "seed": 1000031,
+    "laps": 2.0062459323076256,
+    "crashed": false,
+    "finished": true,
+    "steps": 207
+   },
+   {
+    "seed": 1000032,
+    "laps": 2.0094419731585,
+    "crashed": false,
+    "finished": true,
+    "steps": 198
+   },
+   {
+    "seed": 1000033,
+    "laps": 2.002735326645098,
+    "crashed": false,
+    "finished": true,
+    "steps": 213
+   },
+   {
+    "seed": 1000034,
+    "laps": 2.0027565318454594,
+    "crashed": false,
+    "finished": true,
+    "steps": 207
+   },
+   {
+    "seed": 1000035,
+    "laps": 2.005080193630632,
+    "crashed": false,
+    "finished": true,
+    "steps": 223
+   },
+   {
+    "seed": 1000036,
+    "laps": 2.001023437502672,
+    "crashed": false,
+    "finished": true,
+    "steps": 198
+   },
+   {
+    "seed": 1000037,
+    "laps": 2.0000326826758528,
+    "crashed": false,
+    "finished": true,
+    "steps": 235
+   },
+   {
+    "seed": 1000038,
+    "laps": 2.010269988014125,
+    "crashed": false,
+    "finished": true,
+    "steps": 203
+   },
+   {
+    "seed": 1000039,
+    "laps": 2.0053740616443365,
+    "crashed": false,
+    "finished": true,
+    "steps": 208
+   },
+   {
+    "seed": 1000040,
+    "laps": 2.00488482106212,
+    "crashed": false,
+    "finished": true,
+    "steps": 258
+   },
+   {
+    "seed": 1000041,
+    "laps": 2.0088950782151627,
+    "crashed": false,
+    "finished": true,
+    "steps": 210
+   },
+   {
+    "seed": 1000042,
+    "laps": 2.00794053130563,
+    "crashed": false,
+    "finished": true,
+    "steps": 216
+   },
+   {
+    "seed": 1000043,
+    "laps": 2.0040435960336285,
+    "crashed": false,
+    "finished": true,
+    "steps": 211
+   },
+   {
+    "seed": 1000044,
+    "laps": 2.004757782897466,
+    "crashed": false,
+    "finished": true,
+    "steps": 228
+   },
+   {
+    "seed": 1000045,
+    "laps": 2.0107156548227634,
+    "crashed": false,
+    "finished": true,
+    "steps": 201
+   },
+   {
+    "seed": 1000046,
+    "laps": 2.002573538984091,
+    "crashed": false,
+    "finished": true,
+    "steps": 218
+   },
+   {
+    "seed": 1000047,
+    "laps": 2.0015503816636424,
+    "crashed": false,
+    "finished": true,
+    "steps": 213
+   },
+   {
+    "seed": 1000048,
+    "laps": 2.0022911199483477,
+    "crashed": false,
+    "finished": true,
+    "steps": 198
+   },
+   {
+    "seed": 1000049,
+    "laps": 2.0066544667167965,
+    "crashed": false,
+    "finished": true,
+    "steps": 230
+   },
+   {
+    "seed": 1000050,
+    "laps": 2.008502645770812,
+    "crashed": false,
+    "finished": true,
+    "steps": 220
+   },
+   {
+    "seed": 1000051,
+    "laps": 2.0010900244126546,
+    "crashed": false,
+    "finished": true,
+    "steps": 214
+   },
+   {
+    "seed": 1000052,
+    "laps": 2.0083993337959556,
+    "crashed": false,
+    "finished": true,
+    "steps": 215
+   },
+   {
+    "seed": 1000053,
+    "laps": 2.0085593570254,
+    "crashed": false,
+    "finished": true,
+    "steps": 219
+   },
+   {
+    "seed": 1000054,
+    "laps": 2.0018829140829055,
+    "crashed": false,
+    "finished": true,
+    "steps": 213
+   },
+   {
+    "seed": 1000055,
+    "laps": 2.005853329811469,
+    "crashed": false,
+    "finished": true,
+    "steps": 249
+   },
+   {
+    "seed": 1000056,
+    "laps": 2.0022807113715766,
+    "crashed": false,
+    "finished": true,
+    "steps": 212
+   },
+   {
+    "seed": 1000057,
+    "laps": 2.0103858777165367,
+    "crashed": false,
+    "finished": true,
+    "steps": 224
+   },
+   {
+    "seed": 1000058,
+    "laps": 2.006778746245618,
+    "crashed": false,
+    "finished": true,
+    "steps": 205
+   },
+   {
+    "seed": 1000059,
+    "laps": 2.009444143032997,
+    "crashed": false,
+    "finished": true,
+    "steps": 210
+   },
+   {
+    "seed": 1000060,
+    "laps": 2.0100916026699394,
+    "crashed": false,
+    "finished": true,
+    "steps": 226
+   },
+   {
+    "seed": 1000061,
+    "laps": 2.0018883452239273,
+    "crashed": false,
+    "finished": true,
+    "steps": 234
+   },
+   {
+    "seed": 1000062,
+    "laps": 2.0015035148051923,
+    "crashed": false,
+    "finished": true,
+    "steps": 234
+   },
+   {
+    "seed": 1000063,
+    "laps": 2.0009102472678064,
+    "crashed": false,
+    "finished": true,
+    "steps": 221
+   },
+   {
+    "seed": 1000064,
+    "laps": 2.00033788082609,
+    "crashed": false,
+    "finished": true,
+    "steps": 202
+   },
+   {
+    "seed": 1000065,
+    "laps": 2.000261012447527,
+    "crashed": false,
+    "finished": true,
+    "steps": 216
+   },
+   {
+    "seed": 1000066,
+    "laps": 2.006154516058229,
+    "crashed": false,
+    "finished": true,
+    "steps": 220
+   },
+   {
+    "seed": 1000067,
+    "laps": 2.0061444848413457,
+    "crashed": false,
+    "finished": true,
+    "steps": 232
+   },
+   {
+    "seed": 1000068,
+    "laps": 2.0014717874418606,
+    "crashed": false,
+    "finished": true,
+    "steps": 219
+   },
+   {
+    "seed": 1000069,
+    "laps": 2.0020647197553862,
+    "crashed": false,
+    "finished": true,
+    "steps": 209
+   },
+   {
+    "seed": 1000070,
+    "laps": 2.0039758382840716,
+    "crashed": false,
+    "finished": true,
+    "steps": 189
+   },
+   {
+    "seed": 1000071,
+    "laps": 2.010032460842379,
+    "crashed": false,
+    "finished": true,
+    "steps": 200
+   },
+   {
+    "seed": 1000072,
+    "laps": 2.0005532701550672,
+    "crashed": false,
+    "finished": true,
+    "steps": 217
+   },
+   {
+    "seed": 1000073,
+    "laps": 2.005552317301301,
+    "crashed": false,
+    "finished": true,
+    "steps": 198
+   },
+   {
+    "seed": 1000074,
+    "laps": 2.0090619120389506,
+    "crashed": false,
+    "finished": true,
+    "steps": 194
+   },
+   {
+    "seed": 1000075,
+    "laps": 2.001355418783797,
+    "crashed": false,
+    "finished": true,
+    "steps": 214
+   },
+   {
+    "seed": 1000076,
+    "laps": 2.0014248555068823,
+    "crashed": false,
+    "finished": true,
+    "steps": 217
+   },
+   {
+    "seed": 1000077,
+    "laps": 2.0079791388801067,
+    "crashed": false,
+    "finished": true,
+    "steps": 207
+   },
+   {
+    "seed": 1000078,
+    "laps": 2.0027153691381305,
+    "crashed": false,
+    "finished": true,
+    "steps": 220
+   },
+   {
+    "seed": 1000079,
+    "laps": 2.000132548120377,
+    "crashed": false,
+    "finished": true,
+    "steps": 218
+   },
+   {
+    "seed": 1000080,
+    "laps": 2.0064043636506015,
+    "crashed": false,
+    "finished": true,
+    "steps": 223
+   },
+   {
+    "seed": 1000081,
+    "laps": 2.006169734770429,
+    "crashed": false,
+    "finished": true,
+    "steps": 209
+   },
+   {
+    "seed": 1000082,
+    "laps": 2.0037523898480787,
+    "crashed": false,
+    "finished": true,
+    "steps": 197
+   },
+   {
+    "seed": 1000083,
+    "laps": 2.0058377011440243,
+    "crashed": false,
+    "finished": true,
+    "steps": 209
+   },
+   {
+    "seed": 1000084,
+    "laps": 2.0075472125786336,
+    "crashed": false,
+    "finished": true,
+    "steps": 215
+   },
+   {
+    "seed": 1000085,
+    "laps": 2.004431500495341,
+    "crashed": false,
+    "finished": true,
+    "steps": 217
+   },
+   {
+    "seed": 1000086,
+    "laps": 2.006104377505488,
+    "crashed": false,
+    "finished": true,
+    "steps": 215
+   },
+   {
+    "seed": 1000087,
+    "laps": 2.007380228881746,
+    "crashed": false,
+    "finished": true,
+    "steps": 209
+   },
+   {
+    "seed": 1000088,
+    "laps": 2.0090155803732586,
+    "crashed": false,
+    "finished": true,
+    "steps": 203
+   },
+   {
+    "seed": 1000089,
+    "laps": 2.0084230480930345,
+    "crashed": false,
+    "finished": true,
+    "steps": 197
+   },
+   {
+    "seed": 1000090,
+    "laps": 2.007427042190875,
+    "crashed": false,
+    "finished": true,
+    "steps": 197
+   },
+   {
+    "seed": 1000091,
+    "laps": 2.003931356537621,
+    "crashed": false,
+    "finished": true,
+    "steps": 225
+   },
+   {
+    "seed": 1000092,
+    "laps": 2.0043726082026256,
+    "crashed": false,
+    "finished": true,
+    "steps": 205
+   },
+   {
+    "seed": 1000093,
+    "laps": 2.003619880606087,
+    "crashed": false,
+    "finished": true,
+    "steps": 207
+   },
+   {
+    "seed": 1000094,
+    "laps": 2.0003307064958356,
+    "crashed": false,
+    "finished": true,
+    "steps": 230
+   },
+   {
+    "seed": 1000095,
+    "laps": 2.005450921269159,
+    "crashed": false,
+    "finished": true,
+    "steps": 212
+   },
+   {
+    "seed": 1000096,
+    "laps": 2.0028752682327386,
+    "crashed": false,
+    "finished": true,
+    "steps": 222
+   },
+   {
+    "seed": 1000097,
+    "laps": 2.0062935689193724,
+    "crashed": false,
+    "finished": true,
+    "steps": 199
+   },
+   {
+    "seed": 1000098,
+    "laps": 2.0002610283632225,
+    "crashed": false,
+    "finished": true,
+    "steps": 209
+   },
+   {
+    "seed": 1000099,
+    "laps": 2.0071030906351637,
+    "crashed": false,
+    "finished": true,
+    "steps": 204
+   }
+  ]
+ },
+ "tracks_both_finished": 100,
+ "time_saved_on_common_tracks": 0.10115155861138059
+}
