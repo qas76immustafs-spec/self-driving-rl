@@ -18,7 +18,7 @@
     const o = document.createElement("option");
     o.value = s.file;
     o.textContent = s.iter === "best" ? "Fully trained (best)" :
-      s.iter === 0 ? "Untrained (random weights)" : `After ${(s.env_steps / 1000).toFixed(0)}k steps of practice`;
+      s.iter === 0 ? "Untrained (random weights)" : `After ${Math.floor(s.env_steps / 1000)}k steps of practice`;
     if (s.iter === "best") o.selected = true;
     el("brain").appendChild(o);
   }

@@ -209,7 +209,7 @@ def main():
     stages = [("Start of training", f"{POL / 'iter_0000.json'}@explore"),
               ("After 16k steps", POL / "iter_0002.json"),
               ("After 65k steps", POL / "iter_0008.json"),
-              ("After 200k steps", POL / "iter_0025.json"),
+              ("After 204k steps", POL / "iter_0025.json"),
               ("Fully trained", POL / "best.json")]
     training_curve()
     stages_image(args.seed, stages)
